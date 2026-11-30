@@ -79,10 +79,22 @@ The report uses relationships between the three datasets:
 
 The model supports analysis across customer, order and shipment dimensions.
 
-## Dashboard Pages
+## Dashboard Preview
 
 ### 1. Executive Overview
+[![Executive Overview](Dashboard_Screenshots/1_Executive_Overview.png)](Dashboard_Screenshots/1_Executive_Overview.png)
 
+### 2. Delivery Partner Analysis
+[![Delivery Partner Analysis](Dashboard_Screenshots/2_Delivery_Partner_Analysis.png)](Dashboard_Screenshots/2_Delivery_Partner_Analysis.png)
+
+### 3. Customer & Order Analysis
+[![Customer & Order Analysis](Dashboard_Screenshots/3_Customer_Order_Analysis.png)](Dashboard_Screenshots/3_Customer_Order_Analysis.png)
+
+### 4. Financial Impact
+[![Financial Impact](Dashboard_Screenshots/4_Financial_Impact.png)](Dashboard_Screenshots/4_Financial_Impact.png)
+
+## Dashboard Pages
+### 1. Executive Overview
 Provides a high-level summary of business performance.
 
 Key metrics:
