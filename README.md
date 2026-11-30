@@ -7,6 +7,13 @@ This project focuses on analysing Cash on Delivery (COD) orders and Return to Or
 The objective is to identify the key factors contributing to RTO, understand delivery performance, evaluate financial impact and recommend strategies to reduce COD RTO.
 The business case aims to reduce the COD RTO rate from a 28% baseline to a target of 22%.
 
+## Project Highlights
+- Analysed 6,000 orders across customer, payment and shipment datasets.
+- Identified COD RTO rate of 22.97% compared with prepaid RTO of 2.17%.
+- Evaluated delivery partner performance across city types.
+- Developed financial scenarios for three RTO reduction strategies.
+- Built a four-page interactive Power BI dashboard.
+
 ## Business Problem
 
 High Return to Origin rates create additional logistics costs, operational inefficiencies and revenue challenges.
@@ -192,6 +199,10 @@ The analysis provides a structured approach to understanding COD RTO, evaluating
 - Dashboard screenshots
 - Project documentation
 - Dataset information
+
+## Project Documentation
+
+[Download the Complete Business Analysis Documentation](Documentation/Meesho_COD_RTO_Business_Analysis_Documentation.pdf)
 
 ## Disclaimer
 
